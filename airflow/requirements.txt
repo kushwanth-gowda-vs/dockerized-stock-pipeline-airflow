@@ -1,0 +1,4 @@
+# Extra Python dependencies for Airflow tasks
+requests
+psycopg2-binary
+tenacity
